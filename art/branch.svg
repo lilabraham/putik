@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 44" preserveAspectRatio="none">
+<defs><g id="b"><g fill="#ef87a7"><path id="p" d="M0 0Q-8-9-3-10L0-8 2-10Q7-8 0 0"/><use href="#p" transform="rotate(72)"/><use href="#p" transform="rotate(144)"/><use href="#p" transform="rotate(216)"/><use href="#p" transform="rotate(288)"/></g><circle r="2" fill="#a7753c"/></g></defs>
+<path d="M1 27Q51 9 113 16T246 23Q290 20 348 15T452 17Q515 31 560 9Q524 32 449 19Q403 12 348 17Q238 31 113 18Q61 11 1 27" fill="#894154"/>
+<path stroke="#994666" fill="none" d="M37 18Q67 12 84 4M54 16Q47 25 34 29M503 23Q519 15 526 4M480 22Q499 30 517 32"/>
+<g fill="#75806e"><path d="M49 16Q30 6 25 13L49 16M48 16Q37 17 29 5M507 22Q513 7 503 7Q500 14 507 22M524 21Q542 21 547 29Q532 27 524 21"/></g>
+<use href="#b" transform="translate(35 28) scale(.8)"/><use href="#b" transform="translate(62 14) rotate(32)"/><use href="#b" transform="translate(82 6) scale(.55)"/>
+<use href="#b" transform="translate(494 23) rotate(-30)"/><use href="#b" transform="translate(518 31) scale(.73)"/><use href="#b" transform="translate(524 7) scale(.65)"/>
+<path d="M109 28Q120 25 122 19Q112 18 109 28M438 32Q427 30 428 22Q439 24 438 32" fill="#e090a5"/>
+</svg>
